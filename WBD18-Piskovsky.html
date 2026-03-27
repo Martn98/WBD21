@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oi&display=swap" rel="stylesheet">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folmulář by M. Pískovský</title>
+<style>
+    body {
+        background: rgb(135, 135, 185);
+        font-family: Oi;
+    }
+    form {
+        background-color: bisque;
+        padding: 12px;
+        border-radius: 24px;
+    }
+    form p{
+        background: rosybrown;
+        padding: 12px;
+        margin: 24px 12px;
+        border-radius: 12px;
+        box-shadow: 0 0 10px palevioletred;
+    }
+    input {
+        font-size: 24px;
+    }
+    label {
+        display: block;
+        width: 320px;
+    }
+    .tlacitko{
+        background: black;
+        color: white;
+        padding: 16px 32px;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+    .tlacitko:hover{
+        scale: 1.2;
+    }
+
+</style>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="odkaz odkaz-zpet" href="index.html">Zpět na hlavní stánku</a>
+    <p> Loren Input</p>
+    <form>
+            <p>
+        <label for="jmeno">Jméno:</label>
+        <input type="text" name="jméno" id="jmeno" required>  
+            </p>
+            <p>
+                <label for="ověření">Jste člověk?</label>
+                <input type="checkbox" name="ověření" id="ověření" >  
+            </p>
+            <p>
+
+                <label for="mood"> Moje dnešní nálada:</label>
+                mizerná
+                <input type="radio" name="mood" value="5">
+                <input type="radio" name="mood" value="4">
+                <input type="radio" name="mood" value="3">
+                <input type="radio" name="mood" value="2">
+                <input type="radio" name="mood" value="1">
+                úžasná
+            </p>
+            <p>
+                <label for="foto">Foto:</label>
+                <input type="file" name="foto" id="foto" >  
+            </p>
+            <p>
+                <label for="barva">Oblíbená barva:</label>
+                <input type="color" name="barva" id="barva" >  
+            </p>
+            <p>
+                <label for="date">Datum:</label>
+                <input type="date" name="date" id="date" >  
+            </p>
+
+            <p>
+                <label for="cislo">Oblíbené číslo:</label>
+                <input type="number" name="cislo" id="cislo" >  
+            </p>
+            <p>
+                <label for="heslo">Heslo:</label>
+                <input type="password" name="heslo" id="heslo" >  
+            </p>
+
+            
+            <input type="hidden" name="hidden" id="hidden" >  
+            <input class="tlacitko" type="submit" value="Poptat">
+            <input class="tlacitko" type="reset" value="Smazat vše">
+
+
+    </form>
+
+</body>
+</html>

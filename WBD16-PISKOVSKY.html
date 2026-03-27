@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset= "UTF-8">
+    <title>title</title>   
+    <style>
+            body{ font-size: 24px}
+            #intro { color: rgb(255, 255, 255); background: rgb(0, 0, 0); }
+            #description { color: rgb(48, 49, 129); background: rgb(164, 147, 209); }
+            #features { color: rgb(18, 119, 27); background: rgb(187, 223, 198); }
+       
+            section {
+                min-height: 100vh;
+                text-align: center;
+                align-content: center;
+                padding-right: 4cm;
+                padding-left: 4cm;
+                display: flex;
+                align-items: center;
+                gap: 24px;
+            }
+            body  { margin: 0; }
+
+            nav {
+                background: yellowgreen;
+                color:rgb(48, 49, 129);
+                padding: 12px;
+                text-align: center;
+                position: sticky; top: 0;
+            }
+            html { scroll-behavior: smooth; }
+            .time { font-size: 14px; font-weight: normal; white-space: nowrap; }
+            table {margin: auto;}
+            td,th {
+                padding: 12px;
+                border-width: 5px;
+                border-color: black;
+                border-style: solid;
+                background: #add8e6;
+            }
+            td:hover {cursor: pointer}
+            td{transition: all 0,8s ease;}
+            table:has(td.math:hover) td.math { background-color: springgreen; }
+            
+</style>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="odkaz odkaz-zpet" href="index.html">Zpět na hlavní stánku</a>
+    <nav>
+        <a href="#intro">Úvod</a>
+        👍
+        <a href="#description">Popis</a>
+        👍
+        <a href="#features">Vlastnosti</a>
+        👍
+        <a href="#timetable">Rozvrh hodin</a>
+    </nav>
+    <section id= "intro">
+        <h1>Why do we use it?</h1>
+    </section>
+    <section id="description">
+        <p>
+        It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).
+        </p>
+       
+    </section>
+    <section id="features">
+        <p>
+            There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.
+        </p>
+    
+        <p>
+            All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet.
+        </p>
+        <p>
+            Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock,
+        </p>
+    </section>
+<section id="timetable">
+
+<table>
+<tr>
+    <th>Den</th>
+    <th>0.
+        <div class="time">7:15 - 8:00</div>
+    </th>
+    <th>1.
+        <div class="time">8:10 - 8:55</div>
+    </th>
+    <th>2.
+        <div class="time">9:05 - 9:50</div>
+    </th>
+    <th>3.
+        <div class="time">10:10 - 10:55</div>
+    </th>
+    <th>4.
+        <div class="time">11:05 - 11:50</div>
+    </th>
+    <th>5a.
+        <div class="time">11:55 - 12:40</div>
+    </th>
+    <th>5b.
+        <div class="time">12:30 - 13:15</div>
+    </th>
+    <th>6.
+        <div class="time">13:20 - 14:05</div>
+    </th>
+    <tr>     
+        <td>Pondělí</td>
+        <td>-</td>
+        <td>-</td>
+        <td>NEJ</td>
+        <td>ANJ</td>
+        <td>ICT</td>
+        <td>ICT</td>
+        <td>-</td>
+        <td>CJ</td>
+    </tr>
+    <tr>     
+       
+        <td>Úterý</td>
+        <td>-</td>
+        <td>OSF</td>
+        <td>PRA</td>
+        <td>CEJ</td>
+        <td>PEK</td>
+        <td>-</td>
+        <td>ANJ</td>
+        <td>EKO</td>
+    </tr>
+    <tr>
+    <td>Středa</td>
+    <td>NEJ</td>
+    <td>UCT</td>
+    <td>UCT</td>
+    <td>-</td>
+    <td>EKO</td>
+    <td class="math">MAT</td>
+    <td>-</td>
+    <td>ANJ</td>
+</tr>
+<tr>
+    <td>Čtvrtek</td>
+    <td>ZSV</td>
+    <td>HOZ</td>
+    <td>EKO</td>
+    <td>CEJ</td>
+    <td>PEK</td>
+    <td>ANJ</td>
+    <td>-</td>
+    <td class="math">MAT</td>
+</tr>
+<tr>
+    <td>Pátek</td>
+    <td>WBD</td>
+    <td>WBD</td>
+    <td class="math">MAT</td>
+    <td>UCE</td>
+    <td>UCE</td>
+    <td>-</td>
+    <td>-</td>
+    <td>PRA</td>
+</tr>
+</table>
+</section>
+</body>
+</html>

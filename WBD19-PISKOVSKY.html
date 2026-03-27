@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moje stránka o Mercedes-Benz C-Class ...</title>
+  <style>
+    .tab-switch, .tabs p { display: none; } /* schová inputy s classou tab-switch  a všechny odstavce uvnitř classy tabs */
+    #A:checked ~ .A { display: block; } /* zobrazí odstavec s classou XXX, který sousedí a následuje vybraný radio button s id XXX, XXX nahraďte vaší classou/id a zkopírujte pro každý odstavec */ 
+    #B:checked ~ .B { display: block; }
+    #C:checked ~ .C { display: block; }
+    img {width: 180px; float: left; margin-right: 12px;}
+    section {background-color: lightslategray ;
+    padding: 12px;
+    }
+    body {margin: 0;}
+    h1 {text-align: center;}
+    .tabs {max-width: 800px; margin: 60px auto;}
+    .tabs p, .tab-head {
+        padding: 12px;
+        background-color: lightsteelblue;
+        border: 5px solid DarkSlateGray;
+        border-radius: 24px;
+        margin: 0;
+
+    }
+    .tab-head {
+        position: relative;
+        top: 5px;
+        left: 20px;
+        display: inline-block;
+        border-radius: 24px 24px 0 0;
+        border-bottom-color: lightsteelblue;
+    }
+    .tab-switch:checked + label {
+        border-bottom-color:lightsteelblue;
+    }
+    .modra  {background-color: cornflowerblue;
+    }
+    .gradient {height: 100px; background: linear-gradient(lightslategray,cornflowerblue);
+    }
+    .akordeon p {
+        max-height: 0;
+        overflow: hidden;
+
+    }
+    input[type="checkbox"]:checked + p { 
+        max-height: 200px;
+    }
+    .akordeon input {
+        display: none;
+    }
+    .akordeon label{
+        background: turquoise;
+        display:block;
+        padding: 12px;
+        cursor: pointer;
+        background: linear-gradient(turquoise, rgb(136, 191, 212), turquoise );
+    }
+    .akordeon p {
+        background: turquoise; 
+        margin: 0;
+        padding: 0 12px;
+        transition: all 1s ease;
+        
+    }
+    .akordeon p, .akordeon label {
+        max-width: 880px;
+    }
+    .akordeon label::after{
+        content: " ";
+        display: block;
+        height: 42px;
+        width: 42px;
+        background-image: url( c:\Users\23-b-piskovsky.m\Downloads\šipka.png) ;
+    }
+
+    </style>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="odkaz odkaz-zpet" href="index.html">Zpět na hlavní stánku</a>
+    <section>
+        <h1> First generation (W202; 1993)</h1>
+    <div class="tabs">
+            <input type="radio" name="tab-switch" class="tab-switch" id="A">
+                <label class="tab-head" for="A">A</label>
+            <input type="radio" name="tab-switch" class="tab-switch" id="B">
+                <label class="tab-head" for="B">B</label>
+            <input type="radio" name="tab-switch" class="tab-switch" id="C">
+                <label class="tab-head" for="C">C</label>
+        
+    
+    <p class="A">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Mercedes_W202_front_20071030.jpg">
+        In May 1993, the first generation W202 C-Class was introduced as a replacement for the 190. The first C-Class (W202) sedan was manufactured in August 1992. Additional body styles, updated engine options, and improved safety features were gradually introduced over the following years, helping the W202 establish itself as a strong contender in the compact executive market.
+
+        The W202 marked an important step forward for Mercedes-Benz in terms of refinement, technology, and market positioning. Compared with its predecessor, the W202 offered a wider range of engines, including economical four-cylinder petrol units, smooth inline-six engines, and efficient diesel options.
+        </p>
+        <p class="B">The C-Class sedan was the company's entry-level model up until 1997, when Mercedes launched the A-Class, introducing a smaller and more affordable vehicle that broadened the brand’s appeal to a wider range of customers. The arrival of the A-Class shifted the C-Class slightly upmarket within the lineup, positioning it as a compact executive car rather than the most accessible entry point to the Mercedes-Benz range.
+        </p>
+        <p class="C">Styling themes were carried over from the previous W201 series, but the new series had a smoother and rounder design than the last generation of compact Mercedes, with styling cues from the W124 E-Class. The updated design reflected Mercedes-Benz’s shift toward a more modern and aerodynamic appearance, incorporating softer body lines, improved proportions, and a more refined front and rear profile while maintaining the brand’s traditional elegance and conservative styling.
+        </p>
+    </div>
+    </section>
+        <div class="gradient"></div>
+    
+            <section class="modra">
+                <div class="akordeon">
+            <label for="informace">Základní informace o Mercedes-Benz C-Class</label>
+            <input type="checkbox" id="informace">
+<p>
+    Mercedes-Benz C-Class je řada kompaktních luxusních automobilů vyráběných společností Mercedes-Benz od roku 1993. Tento model nahradil starší vůz Mercedes-Benz 190 (W201) a stal se jedním z nejmenších modelů značky, dokud nebyla v roce 1997 uvedena A-Class. C-Class patří do kategorie „compact executive cars“ (střední třída) a během let byl dostupný s pohonem zadních kol nebo s pohonem všech kol 4MATIC.
+    <br>
+</p>
+            <label for="verze">Karosářské verze a generace modelu</label>
+            <input type="checkbox" id="verze">
+<p>
+    C-Class se během své historie vyráběla v několika karosářských verzích. Základní variantou je čtyřdveřový sedan, ale k dispozici byl také kombík (station wagon/estate) a v některých generacích i kupé nebo hatchback označovaný jako SportCoupé. Postupně vzniklo několik generací modelu – například W202 (1993), W203 (2000), W204 (2007), W205 (2014) a nejnovější W206 uvedená v roce 2021.
+    <br>
+</p>
+            <label for="nej">Nejnovější generace a moderní technologie</label>
+            <input type="checkbox" id="nej">
+<p>
+    Současná pátá generace W206 se vyrábí od roku 2021 a nabízí moderní technologie, včetně mild-hybridních a plug-in hybridních pohonů. K dispozici je jako sedan, kombi (estate) nebo prodloužený sedan pro některé trhy. Modely mají různé výkony motorů a automatickou převodovku 9G-Tronic, přičemž sportovní verze AMG poskytují výrazně vyšší výkon.
+    <br>
+</p>
+
+                </div>
+            </section>
+</body>
+</html>
